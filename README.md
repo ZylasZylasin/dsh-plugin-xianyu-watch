@@ -33,6 +33,8 @@ DeepSeek Harness（DSH）插件：盯闲鱼买家消息，出现新消息就推�
 
 需要 DSH 0.2.2 或更高版本，Node.js 22 或更高版本。
 
+不想克隆仓库的话，可以直接下载 [v0.1.0 发布包](https://github.com/ZylasZylasin/dsh-plugin-xianyu-watch/releases/latest)，解压后在 DSH 里按同样方式添加即可。
+
 ```bash
 # 1. 取得代码并安装依赖
 git clone https://github.com/ZylasZylasin/dsh-plugin-xianyu-watch.git
