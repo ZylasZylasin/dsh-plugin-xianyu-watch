@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Xianyu message watch",
+    "description": "Watches Xianyu buyer messages and pushes each new one into a bound DSH session, waking the agent. Protocol-level, no browser: the QR code is rendered in Settings for phone scanning and messages arrive over a WebSocket. Delivery can be normal or an interjection.",
+    "detail": "docs/DETAIL.md"
+  }
+}

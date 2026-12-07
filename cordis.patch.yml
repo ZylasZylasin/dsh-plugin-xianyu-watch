@@ -1,0 +1,9 @@
+# dsh-plugin-xianyu-watch bundle patch
+# 往 profile 的 host composition 里插一行；name 必须与 package.json 的 name 完全一致。
+- insert:
+    - id: xianyu-watch
+      name: 'dsh-plugin-xianyu-watch'
+      config:
+        autoStart: true
+        # 默认投递方式：followup=正常发送（等本轮结束） / steer=插话（当前轮下一步可见）
+        deliveryMode: 'followup'
