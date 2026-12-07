@@ -1,0 +1,25 @@
+# 依赖与运行时不会提交 / 打包的内容
+node_modules/
+package-lock.json
+
+# 本地状态与凭证（绝不提交）
+*.log
+state.json
+*.db
+*.sqlite
+.env
+.env.*
+*.pem
+*.key
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 临时产物
+tmp/
+temp/
+*.tmp
+coverage/
