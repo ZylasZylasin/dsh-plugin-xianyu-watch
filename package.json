@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-xianyu-watch",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "DeepSeek Harness 插件：盯闲鱼买家消息，出现新消息就推到你指定的 DSH 会话并唤醒 AI。协议直连，不依赖浏览器。",
   "type": "module",

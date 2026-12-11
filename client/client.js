@@ -14,7 +14,7 @@ window.__ModuleLoader__.load({
     const h = React.createElement
 
     const API = '/plugins/dsh-xianyu-watch'
-    const VERSION = '0.1.0'
+    const VERSION = '0.1.1'
     const AUTHOR = 'Zylas'
     const GITHUB_URL = 'https://github.com/ZylasZylasin'
     const SITE_URL = 'https://www.zzoppi.top'
@@ -137,9 +137,18 @@ window.__ModuleLoader__.load({
 
       const auth = state.auth || {}
       const im = state.im || {}
+      const AUTH_LABEL = {
+        'logged-in': '已登录',
+        'waiting-scan': '等待扫码',
+        scanned: '已扫码，待确认',
+        expired: '登录已失效',
+        'logged-out': '未登录',
+        error: '出错',
+      }
       const qrState = String(auth.state || '')
+      const authLabel = AUTH_LABEL[qrState] || qrState
       const showQr = qrState === 'waiting-scan' || qrState === 'scanned' || (qrState === 'logged-in' && auth.qr != null)
-      const authColor = qrState === 'logged-in' ? OK : (qrState === 'error' ? DANGER : MUTED)
+      const authColor = qrState === 'logged-in' ? OK : ((qrState === 'error' || qrState === 'expired') ? DANGER : MUTED)
       const imColor = im.state === 'connected' ? OK : (im.state === 'error' ? DANGER : MUTED)
       const known = new Set(sessions.map((row) => row.id))
 
@@ -148,7 +157,7 @@ window.__ModuleLoader__.load({
         h('div', null,
           h(Line, { muted: true }, '盯闲鱼买家消息，出现新消息就推到你勾选的会话。协议直连，不依赖浏览器。'),
           h('div', { style: { marginTop: 8, fontSize: 12, color: authColor } },
-            '登录：' + (qrState === 'logged-in' ? '已登录' : qrState) + (auth.reason ? ' · ' + auth.reason : '')),
+            '登录：' + authLabel + (auth.reason ? ' · ' + auth.reason : '')),
           h('div', { style: { fontSize: 12, color: imColor } },
             '消息通道：' + (im.state || 'idle') + (im.reason ? ' · ' + im.reason : '')),
           h('div', { style: { fontSize: 11, color: MUTED } },
