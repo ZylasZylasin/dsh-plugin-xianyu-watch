@@ -1,5 +1,8 @@
 # dsh-plugin-xianyu-watch
 
+<p align="center"><img src="docs/images/xianyu-watch-settings.webp" width="860" alt="闲鱼消息值守：扫码登录、消息通道状态与投递目标选择"><br><sub>闲鱼消息值守：扫码登录、消息通道状态与投递目标选择</sub></p>
+
+
 > 作者：Zylas ｜ GitHub：https://github.com/ZylasZylasin ｜ 个人站：https://www.zzoppi.top
 
 版本：0.1.1 ｜ 许可证：MIT
